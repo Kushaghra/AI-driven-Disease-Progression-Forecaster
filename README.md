@@ -13,6 +13,9 @@ This project implements a novel approach to disease progression prediction by tr
 - Handling of sparse and missing temporal data
 - Interpretable disease stage predictions
 - Comprehensive evaluation metrics and visualizations
+- Time-series data augmentation
+- Hierarchical model architecture
+- Advanced validation metrics for temporal sequences
 
 ## Technical Stack
 
@@ -125,3 +128,7 @@ If you use this code in your research, please cite:
     url = {https://github.com/yourusername/disease-progression-forecaster}
 }
 ```
+=======
+# AI-driven-Disease-Progression-Forecaster
+AI-driven Disease Progression Forecaster
+>>>>>>> 80824918aa5945460a93a7e4eb228390b6e3b2fe
